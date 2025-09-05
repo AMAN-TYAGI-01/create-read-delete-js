@@ -1,0 +1,25 @@
+{
+  "Practice": [
+    {
+      "id": "b369",
+      "name": "lovekush",
+      "age": "23",
+      "city": "bhopal",
+      "contact": "4958333333"
+    },
+    {
+      "id": "578a",
+      "name": "lovekush",
+      "age": "23",
+      "city": "bhopal",
+      "contact": "495833"
+    },
+    {
+      "id": "ca9b",
+      "name": "author1",
+      "age": "4",
+      "city": "bhopal",
+      "contact": "495833"
+    }
+  ]
+}
